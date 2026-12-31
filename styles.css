@@ -592,6 +592,15 @@ main { display: block; }
 }
 
 /* --------------------------------------------------------------------------
+   Urban Sketch
+   -------------------------------------------------------------------------- */
+
+.urban {
+  border-top: 1px solid var(--line);
+}
+.urban-grid { column-count: 4; }
+
+/* --------------------------------------------------------------------------
    Exhibitions
    -------------------------------------------------------------------------- */
 
@@ -1223,6 +1232,7 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 1120px) {
   .works-grid { column-count: 3; }
+  .urban-grid { column-count: 2; }
 }
 
 @media (max-width: 960px) {

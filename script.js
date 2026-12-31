@@ -60,9 +60,9 @@
     revealEls.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
-  /* ---------- 작품 필터 ---------- */
+  /* ---------- 작품 필터 (메인 #works 갤러리만 대상, #urban 제외) ---------- */
   var filterBtns = Array.prototype.slice.call(doc.querySelectorAll('.filter'));
-  var workEls = Array.prototype.slice.call(doc.querySelectorAll('.work'));
+  var workEls = Array.prototype.slice.call(doc.querySelectorAll('#works .work'));
   var countEl = doc.getElementById('workCount');
 
   function applyFilter(key) {
