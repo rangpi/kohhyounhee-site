@@ -510,6 +510,15 @@ main { display: block; }
   box-shadow: 0 26px 50px -40px rgba(40, 32, 22, .5);
 }
 .about-moments figure:nth-child(2) img { object-position: right 20%; }
+.about-moments-wide { margin-top: clamp(14px, 2.2vw, 28px); }
+.statement .about-moments-wide img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: fill;
+  display: block;
+  box-shadow: 0 26px 50px -40px rgba(40, 32, 22, .5);
+}
 
 /* --------------------------------------------------------------------------
    Works
