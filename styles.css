@@ -481,6 +481,36 @@ main { display: block; }
   color: var(--muted);
 }
 
+/* Moments (작가 소개 하단 — 인물·여행 사진) */
+.about-moments-wrap {
+  grid-column: 1 / -1;
+  margin-top: clamp(20px, 2.8vw, 40px);
+}
+.statement .about-moments-label {
+  margin: 0 0 clamp(12px, 1.4vw, 18px);
+  font-family: var(--sans);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .3em;
+  line-height: 1.4;
+  color: var(--accent);
+}
+.about-moments {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 2.2vw, 28px);
+  align-items: start;
+}
+.about-moments figure { margin: 0; }
+.statement .about-moments img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 20%;
+  box-shadow: 0 26px 50px -40px rgba(40, 32, 22, .5);
+}
+.about-moments figure:nth-child(2) img { object-position: right 20%; }
+
 /* --------------------------------------------------------------------------
    Works
    -------------------------------------------------------------------------- */
@@ -1292,6 +1322,7 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
   .archive-title span { display: block; margin: 4px 0 0; }
   .expo-gallery { grid-template-columns: minmax(0, 1fr); }
   .studio-strip { grid-template-columns: minmax(0, 1fr); }
+  .about-moments { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px; }
   .cv-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-stats { gap: 16px 22px; }
   .hero-stats li { padding-right: 22px; }
